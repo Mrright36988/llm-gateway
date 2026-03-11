@@ -1,0 +1,21 @@
+[SYS] 2026/03/10 - 15:42:01 | initializing token encoders 
+[SYS] 2026/03/10 - 15:42:01 | token encoders initialized 
+[SYS] 2026/03/10 - 15:42:01 | SQL_DSN not set, using SQLite as database 
+[SYS] 2026/03/10 - 15:42:01 | database migration started 
+[SYS] 2026/03/10 - 15:42:01 | system is already initialized at: 2026-03-10 15:12:54 +0800 CST 
+[SYS] 2026/03/10 - 15:42:01 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2026/03/10 - 15:42:01 | i18n initialized with languages: zh-CN, zh-TW, en 
+[SYS] 2026/03/10 - 15:42:01 | Loaded 0 custom OAuth providers 
+[SYS] 2026/03/10 - 15:42:01 | New API v0.0.0 started 
+[SYS] 2026/03/10 - 15:42:01 | 正在更新数据看板数据... 
+[INFO] 2026/03/10 - 15:42:01 | SYSTEM | subscription quota reset task started: tick=1m0s 
+[SYS] 2026/03/10 - 15:42:01 | 保存数据看板数据成功，共保存0条数据 
+[INFO] 2026/03/10 - 15:42:01 | SYSTEM | codex credential auto-refresh task started: tick=10m0s threshold=24h0m0s 
+[SYS] 2026/03/10 - 15:42:01 | upstream model update task started: interval=30m0s 
+
+  [32mNew API v0.0.0[0m  ready in 50 ms
+
+  ➜  [1mLocal:[0m   http://localhost:3010/
+  ➜  [1mNetwork:[0m http://10.1.150.219:3010/
+
+[GIN] 2026/03/10 - 15:42:04 | api | 20260310074204613084000a8tWifMw | 200 |     214.459µs |       127.0.0.1 |     GET /api/status

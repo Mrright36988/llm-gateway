@@ -1,0 +1,57 @@
+[SYS] 2026/03/10 - 16:21:47 | initializing token encoders 
+[SYS] 2026/03/10 - 16:21:47 | token encoders initialized 
+[SYS] 2026/03/10 - 16:21:47 | using PostgreSQL as database 
+[SYS] 2026/03/10 - 16:21:47 | database migration started 
+[SYS] 2026/03/10 - 16:21:47 | system is already initialized at: 2026-03-10 12:52:59 +0800 CST 
+[SYS] 2026/03/10 - 16:21:47 | SYNC_FREQUENCY not set, use default value 60 
+[SYS] 2026/03/10 - 16:21:47 | Redis is enabled 
+[SYS] 2026/03/10 - 16:21:47 | i18n initialized with languages: zh-CN, zh-TW, en 
+[SYS] 2026/03/10 - 16:21:47 | Loaded 0 custom OAuth providers 
+[SYS] 2026/03/10 - 16:21:47 | New API  started 
+[SYS] 2026/03/10 - 16:21:47 | memory cache enabled 
+[SYS] 2026/03/10 - 16:21:47 | sync frequency: 60 seconds 
+[SYS] 2026/03/10 - 16:21:47 | channels synced from database 
+[SYS] 2026/03/10 - 16:21:47 | batch update enabled with interval 5s 
+[INFO] 2026/03/10 - 16:21:47 | SYSTEM | codex credential auto-refresh task started: tick=10m0s threshold=24h0m0s 
+[SYS] 2026/03/10 - 16:21:47 | 正在更新数据看板数据... 
+[SYS] 2026/03/10 - 16:21:47 | 保存数据看板数据成功，共保存0条数据 
+[SYS] 2026/03/10 - 16:21:47 | upstream model update task started: interval=30m0s 
+[INFO] 2026/03/10 - 16:21:47 | SYSTEM | subscription quota reset task started: tick=1m0s 
+
+  [32mNew API [0m  ready in 640 ms
+
+  ➜  [1mNetwork:[0m http://172.26.0.4:3000/
+
+[GIN] 2026/03/10 - 16:21:51 | web | 202603100821517033269699eMqE7Rr | 200 |    2.291208ms |    192.168.65.1 |     GET /
+[GIN] 2026/03/10 - 16:21:51 | api | 20260310082151958112802VRWvUKU1 | 200 |    2.884167ms |    192.168.65.1 |     GET /api/status
+[GIN] 2026/03/10 - 16:21:52 | api | 2026031008215239751677HGiSR2W5 | 401 |      8.6065ms |    192.168.65.1 |     GET /api/user/self
+[GIN] 2026/03/10 - 16:21:52 | web | 2026031008215270852719fOuGsMUm | 200 |     734.708µs |    192.168.65.1 |     GET /login?expired=true
+[GIN] 2026/03/10 - 16:21:52 | api | 20260310082152107052761qlWUtMpc | 200 |       788.5µs |    192.168.65.1 |     GET /api/status
+[GIN] 2026/03/10 - 16:21:59 | api | 20260310082159437130167XhH3ca2q | 200 |   83.778875ms |    192.168.65.1 |    POST /api/user/login?turnstile=
+[GIN] 2026/03/10 - 16:21:59 | api | 20260310082159535418583aUmMnyDD | 200 |    2.923042ms |    192.168.65.1 |     GET /api/user/self
+[GIN] 2026/03/10 - 16:21:59 | web | 202603100821595348343752wciTV8T | 200 |    4.976042ms |    192.168.65.1 |     GET /assets/IllustrationConstruction-DDj0qBFi.js
+[GIN] 2026/03/10 - 16:21:59 | web | 20260310082159534762583ebQk2CvC | 200 |   43.612917ms |    192.168.65.1 |     GET /assets/index-CbP8op_t.js
+[GIN] 2026/03/10 - 16:21:59 | api | 20260310082159622810917BddB6pan | 200 |     838.833µs |    192.168.65.1 |     GET /api/user/self
+[GIN] 2026/03/10 - 16:21:59 | web | 20260310082159623806958naee2tR4 | 404 |     682.083µs |    192.168.65.1 |     GET /api/data/?username=&start_timestamp=1773044519&end_timestamp=1773134519&default_time=hour
+[SYS] 2026/03/10 - 16:22:02 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:22:02 | 任务进度轮询完成 
+[GIN] 2026/03/10 - 16:22:03 | web | 20260310082203244161543wqjXhs6r | 404 |      845.25µs |    192.168.65.1 |     GET /api/data/?username=&start_timestamp=1773044523&end_timestamp=1773134523&default_time=hour
+[GIN] 2026/03/10 - 16:22:03 | api | 20260310082203244158418WdpItBc0 | 200 |     2.47375ms |    192.168.65.1 |     GET /api/user/self
+[GIN] 2026/03/10 - 16:22:04 | web | 2026031008220457254916988NoHVPN | 404 |     542.958µs |    192.168.65.1 |     GET /api/data/?username=&start_timestamp=1773044524&end_timestamp=1773134524&default_time=hour
+[GIN] 2026/03/10 - 16:22:04 | api | 20260310082204572552252xo1gMlyp | 200 |    1.744584ms |    192.168.65.1 |     GET /api/user/self
+[GIN] 2026/03/10 - 16:22:17 | api | 20260310082217156540383u22ATyzL | 200 |    1.456333ms |             ::1 |     GET /api/status
+[SYS] 2026/03/10 - 16:22:17 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:22:17 | 任务进度轮询完成 
+[SYS] 2026/03/10 - 16:22:32 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:22:32 | 任务进度轮询完成 
+[GIN] 2026/03/10 - 16:22:47 | api | 20260310082247230713800deRXglK2 | 200 |    1.198541ms |             ::1 |     GET /api/status
+[SYS] 2026/03/10 - 16:22:47 | syncing options from database 
+[SYS] 2026/03/10 - 16:22:47 | syncing channels from database 
+[SYS] 2026/03/10 - 16:22:47 | channels synced from database 
+[SYS] 2026/03/10 - 16:22:47 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:22:47 | 任务进度轮询完成 
+[SYS] 2026/03/10 - 16:23:02 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:23:02 | 任务进度轮询完成 
+[GIN] 2026/03/10 - 16:23:17 | api | 20260310082317293496883IqZOqJTU | 200 |     886.083µs |             ::1 |     GET /api/status
+[SYS] 2026/03/10 - 16:23:17 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 16:23:17 | 任务进度轮询完成 

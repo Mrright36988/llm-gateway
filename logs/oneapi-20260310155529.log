@@ -1,0 +1,7 @@
+[SYS] 2026/03/10 - 15:55:29 | initializing token encoders 
+[SYS] 2026/03/10 - 15:55:29 | token encoders initialized 
+[SYS] 2026/03/10 - 15:55:29 | using PostgreSQL as database 
+[SYS] 2026/03/10 - 15:55:29 | database migration started 
+[FATAL] 2026/03/10 - 15:55:29 | [failed to initialize database: failed to connect to `user=root database=new-api`:
+	172.26.0.4:5432 (postgres): dial error: dial tcp 172.26.0.4:5432: connect: connection refused
+	172.26.0.4:5432 (postgres): dial error: dial tcp 172.26.0.4:5432: connect: connection refused] 

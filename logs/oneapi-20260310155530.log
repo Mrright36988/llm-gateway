@@ -1,0 +1,31 @@
+[SYS] 2026/03/10 - 15:55:30 | initializing token encoders 
+[SYS] 2026/03/10 - 15:55:30 | token encoders initialized 
+[SYS] 2026/03/10 - 15:55:30 | using PostgreSQL as database 
+[SYS] 2026/03/10 - 15:55:30 | database migration started 
+[SYS] 2026/03/10 - 15:55:31 | system is already initialized at: 2026-03-10 12:52:59 +0800 CST 
+[SYS] 2026/03/10 - 15:55:31 | SYNC_FREQUENCY not set, use default value 60 
+[SYS] 2026/03/10 - 15:55:31 | Redis is enabled 
+[SYS] 2026/03/10 - 15:55:31 | i18n initialized with languages: zh-CN, zh-TW, en 
+[SYS] 2026/03/10 - 15:55:31 | Loaded 0 custom OAuth providers 
+[SYS] 2026/03/10 - 15:55:31 | New API v0.11.4-alpha.5 started 
+[SYS] 2026/03/10 - 15:55:31 | memory cache enabled 
+[SYS] 2026/03/10 - 15:55:31 | sync frequency: 60 seconds 
+[SYS] 2026/03/10 - 15:55:31 | channels synced from database 
+[SYS] 2026/03/10 - 15:55:31 | 正在更新数据看板数据... 
+[SYS] 2026/03/10 - 15:55:31 | 保存数据看板数据成功，共保存0条数据 
+[INFO] 2026/03/10 - 15:55:31 | SYSTEM | codex credential auto-refresh task started: tick=10m0s threshold=24h0m0s 
+[SYS] 2026/03/10 - 15:55:31 | batch update enabled with interval 5s 
+[INFO] 2026/03/10 - 15:55:31 | SYSTEM | subscription quota reset task started: tick=1m0s 
+[SYS] 2026/03/10 - 15:55:31 | upstream model update task started: interval=30m0s 
+
+  [32mNew API v0.11.4-alpha.5[0m  ready in 1059 ms
+
+  ➜  [1mNetwork:[0m http://172.26.0.2:3000/
+
+[SYS] 2026/03/10 - 15:55:46 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 15:55:46 | 任务进度轮询完成 
+[GIN] 2026/03/10 - 15:56:00 | api | 20260310075600623310292j0BaqIdo | 200 |    1.141542ms |             ::1 |     GET /api/status
+[SYS] 2026/03/10 - 15:56:01 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 15:56:01 | 任务进度轮询完成 
+[SYS] 2026/03/10 - 15:56:16 | 任务进度轮询开始 
+[SYS] 2026/03/10 - 15:56:16 | 任务进度轮询完成 
